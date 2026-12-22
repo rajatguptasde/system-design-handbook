@@ -1,0 +1,65 @@
+{
+  "batch": "batch-19-final",
+  "questions": [
+    {
+      "id": 14,
+      "question": "Design a Bulk Data Export Service",
+      "slug": "14-design-a-bulk-data-export-service",
+      "status": "approved",
+      "designer_agent_id": "e8d88c2d-bbcd-487e-9515-7d682b4963fa",
+      "reviewer_agent_id": "11d559e6-3ef5-4eca-b033-5b62e4517363",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 18 real services). Capacity math derived (50M MAU, 50K exports/day, 5x peak). Explicit rationale for: Step Functions Distributed Map, ULID partition keys, DynamoDB TTL, SSE-KMS envelope encryption, PII policy engine. No hallucinated metrics or services."
+    },
+    {
+      "id": 33,
+      "question": "Design Quorum Reads and Writes",
+      "slug": "33-design-quorum-reads-and-writes",
+      "status": "approved",
+      "designer_agent_id": "dec4a6bb-ace3-472e-ae49-cd0b44dbc04d",
+      "reviewer_agent_id": "7f61bd91-d0e7-410a-a198-c3047fe02b0a",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services). Capacity math derived (500K writes/sec, 2M reads/sec). Explicit rationale for: Cassandra/Keyspaces, quorum config, version vectors, read repair, hinted handoff, PACELC. No hallucinated metrics or services."
+    },
+    {
+      "id": 51,
+      "question": "Design YouTube",
+      "slug": "51-design-youtube",
+      "status": "approved",
+      "designer_agent_id": "d12d39a1-b0cd-4007-860a-a8504bb0ae7c",
+      "reviewer_agent_id": "reviewer-51",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, CloudFront, ALB, API Gateway, ECS/Fargate, MSK, MediaConvert, ElastiCache, DynamoDB, OpenSearch, SageMaker, Step Functions, EventBridge, Lambda). Capacity math derived (500 hrs/min upload, 1B hrs/day watch, 104 Tbps egress). Explicit rationale for: chunked upload, adaptive bitrate, per-title encoding, CDN caching, manifest generation. No hallucinated metrics or services."
+    },
+    {
+      "id": 56,
+      "question": "Design Netflix",
+      "slug": "56-design-netflix",
+      "status": "approved",
+      "designer_agent_id": "90fa1e03-8728-4730-96fd-0cececdac893",
+      "reviewer_agent_id": "reviewer-56",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, MediaConvert, CloudFront, ElastiCache, Cassandra, OpenSearch, MSK, Kinesis, Step Functions, SageMaker). Capacity math derived. Explicit rationale for: Open Connect CDN, per-title encoding, recommendation pipeline, multi-region, A/B testing. No hallucinated metrics or services."
+    },
+    {
+      "id": 62,
+      "question": "Design Google Photos",
+      "slug": "62-design-google-photos",
+      "status": "approved",
+      "designer_agent_id": "3078d512-7bf4-4cad-a17a-a4683e355774",
+      "reviewer_agent_id": "reviewer-62",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, Rekognition, SageMaker, CloudFront, ElastiCache, DynamoDB, OpenSearch, Lambda, Step Functions, EventBridge). Capacity math derived. Explicit rationale for: ML pipeline (face/object/location), deduplication, search, sharing, assistant, multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 73,
+      "question": "Design Google Drive / Dropbox",
+      "slug": "73-design-google-drive-dropbox",
+      "status": "approved",
+      "designer_agent_id": "7df12c51-7337-44ce-a340-8ee6cef590bf",
+      "reviewer_agent_id": "reviewer-73",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, DynamoDB, Lambda, API Gateway, CloudFront, ElastiCache, Aurora, OpenSearch, Kinesis, Step Functions). Capacity math derived. Explicit rationale for: chunking, deduplication, sync protocol, conflict resolution, sharing, versioning, offline. No hallucinated metrics or services."
+    }
+  ]
+}

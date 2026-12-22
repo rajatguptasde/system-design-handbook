@@ -1,0 +1,132 @@
+Design a Push Notification Platform
+Design an API Rate Limiter Library
+Design an Idempotency Middleware
+Design a Collaborative Document Editor
+Design a Distributed Lock Service
+Design a Customer Support Ticketing System
+Design Backpressure and Load Shedding
+Design a Polling / Voting System
+Design a Backup and Restore Service
+Design a Leaderboard Service
+Design a Malware / File Scanning Pipeline
+Design a Circuit Breaker Library
+Design a Thread-Safe In-Memory Cache
+Design a Thread Pool / Executor
+Design a Transactional Outbox / Inbox
+Design a Distributed Tracing Platform
+Design a File System API
+Design a Concurrent Seat Reservation Module
+Design a Geospatial Search Service
+Design a Schema Registry Client
+Design an Email Service
+Design a Payment Transaction State Machine
+Design a Calendar Scheduling Service
+Design a Web Crawler
+Design an Alerting and On-Call Platform
+Design a Serverless Function Execution Platform
+Design a Learning Management Platform
+Design a Leader Election Service
+Design CAP and PACELC Trade-offs for a Product
+Design a Distributed Counter
+Design a Package Registry
+Design a Data Migration Platform
+Design a Parking Lot with Reservations
+Design a Retry and Backoff Library
+Design an In-Memory Search Index
+Design a Service Discovery System
+Design a Distributed Cache Invalidation System
+Design a Distributed Configuration Store
+Design a Distributed Scheduler for Cron Jobs
+Design a Tenant-Aware Data Partitioning Strategy
+Design SLOs and Error Budgets for a Backend Service
+Design a Bulk Data Export Service
+Design a Ride Dispatch Matching Engine
+Design a Search Indexing Pipeline
+Design a Smart Home IoT Platform
+Design Exactly-Once Processing (Practical Semantics)
+Design a Multi-Region Active-Active Service
+Design a Global ID Generation Service
+Design a Connection Pool
+Design a Recommendation System Platform
+Design a Plugin-Based Notification Framework
+Design a Durable Task Scheduler
+Design a URL Preview / Metadata Fetcher
+Design a Token Bucket with Distributed Backing Store
+Design a Local Event Bus
+Design a Distributed Build System
+Design a Workflow Orchestration Platform
+Design a Fleet / Vehicle Tracking Platform
+Design Consistent Hashing for Sharded Services
+Design Disaster Recovery for a Stateful Service
+Design Quorum Reads and Writes
+Design Multi-Level Caching Strategy
+Design a Pub/Sub Notification Broker
+Design a Video Streaming Platform
+Design an E-commerce Marketplace
+Design a Feature Flag Service
+Design a Real-Time Analytics Platform
+Design a News Feed
+Design a Message Queue
+Design a Configuration Management Service
+Design a Food Delivery Platform
+Design a Web Search Engine
+Design a Ride-Sharing Platform
+Design a CDC Pipeline
+Design a Payment Gateway
+Design a Centralized Logging Platform
+Design a Shopping Cart
+Design a Multi-Tenant SaaS Platform
+Design YouTube
+Design a Live Streaming Platform
+Design an Identity and Access Management System
+Design an Order Management System
+Design an Event-Driven Architecture Platform
+Design Netflix
+Design a Music Streaming Service
+Design Instagram
+Design a Data Lake Ingestion Platform
+Design a Metrics Monitoring Platform
+Design an Airline Reservation System
+Design Google Photos
+Design a Ticket Booking System
+Design an Experimentation / A-B Testing Platform
+Design an Event Streaming Platform
+Design a Fraud Detection Platform
+Design a Banking Ledger
+Design a Search Autocomplete System
+Design a Secrets Management Service
+Design an API Gateway
+Design a Digital Wallet
+Design a Subscription Billing System
+Design Google Drive / Dropbox
+Design an Inventory Management System
+Notification Delivery Platform
+Parking Lot
+Rate Limiter
+Design a Workflow Engine
+API Design for a Todo Service
+Distributed Task Executor
+Chat / Messaging System
+Library Management System
+File Upload Service
+Design a Simple URL Shortener
+In-Memory Key-Value Store
+Payment Processing System
+Concurrent LRU Cache
+Global Rate Limiting at Massive Scale
+Ride-Hailing Dispatch
+Elevator Controller
+Distributed Job Scheduler
+Distributed Cache
+Global Multi-Region Feed Service
+Distributed Transaction / Saga Orchestrator
+Distributed Cache
+Rate Limiter
+Notification Delivery Platform
+Ride-Hailing Dispatch
+URL Shortener
+Parking Lot
+Chat / Messaging System
+Elevator Controller
+Payment Processing System
+Notification Service

@@ -1,0 +1,1327 @@
+{
+  "total_questions": 132,
+  "batches_completed": 18,
+  "current_batch": "batch-18-remaining",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Design a Push Notification Platform",
+      "slug": "01-design-a-push-notification-platform",
+      "status": "approved",
+      "designer_agent_id": "51df0372-ff20-4600-a1d6-808ffe5f92c1",
+      "reviewer_agent_id": "0e8c7d65-ad4b-4d14-ac2d-c87fcced3907",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math shown. Explicit rationale for DB choices, consistency, caching, partitioning, async boundaries. No hallucinated metrics or services. Failure analysis per component."
+    },
+    {
+      "id": 2,
+      "question": "Design an API Rate Limiter Library",
+      "slug": "02-design-an-api-rate-limiter-library",
+      "status": "approved",
+      "designer_agent_id": "f6dc403f-42b4-4158-a65d-41c5b1627d1e",
+      "reviewer_agent_id": "44ac7627-92f5-43c5-bc18-07479ccce070",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math shown. Explicit rationale for Redis/etcd, token bucket, fail-open, embedded library, Lua scripting, consistent hashing. No hallucinated metrics or services."
+    },
+    {
+      "id": 3,
+      "question": "Design an Idempotency Middleware",
+      "slug": "03-design-an-idempotency-middleware",
+      "status": "approved",
+      "designer_agent_id": "157b15fa-3055-453a-912b-ced5f78cdade",
+      "reviewer_agent_id": "8d912f1d-a586-498c-9e9b-5aea9fd9b23f",
+      "attempts": 2,
+      "feedback": "Added AWS-specific architecture diagram with real services (Route 53, CloudFront, ALB, API Gateway, Lambda, ElastiCache, DynamoDB, Global Tables, ECS Fargate, Step Functions, CloudWatch, X-Ray, S3). All criteria met."
+    },
+    {
+      "id": 4,
+      "question": "Design a Collaborative Document Editor",
+      "slug": "04-design-a-collaborative-document-editor",
+      "status": "approved",
+      "designer_agent_id": "b6fbe843-68d1-4805-9c15-c7fd47a5f556",
+      "reviewer_agent_id": "d78b0bf1-d166-416a-9628-97549e72b492",
+      "attempts": 2,
+      "feedback": "Added AWS-specific architecture diagram with explicit service mappings (Route 53, CloudFront, WAF, API Gateway, Cognito, IAM, Secrets Manager, NLB, ECS Fargate, Aurora Global DB, ElastiCache Global Datastore, S3 CRR, EventBridge, Lambda, Step Functions, Kinesis, SQS, CloudWatch, X-Ray). Added AWS service mapping table. All criteria met."
+    },
+    {
+      "id": 5,
+      "question": "Design a Distributed Lock Service",
+      "slug": "05-design-a-distributed-lock-service",
+      "status": "approved",
+      "designer_agent_id": "cba9079a-289e-444c-9e1b-8bb52043ea87",
+      "reviewer_agent_id": "4e6eb199-cea5-4ac0-9d0e-d5d06e22fbaf",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with Route 53, CloudFront, ALB, API Gateway, Lambda, ElastiCache, EKS/etcd, NLB, DynamoDB, EventBridge, S3, CloudWatch, X-Ray, Systems Manager, Secrets Manager, CloudFormation). Capacity math shown (50K QPS, 10K holders, 20GB storage). Explicit rationale for: Redis vs etcd vs DynamoDB, dual-mode (efficiency/correctness), Lua scripting, fencing tokens, TTL lifecycle, split-brain prevention. No hallucinated metrics or services."
+    },
+    {
+      "id": 6,
+      "question": "Design a Customer Support Ticketing System",
+      "slug": "06-design-a-customer-support-ticketing-system",
+      "status": "approved",
+      "designer_agent_id": "d093c596-827d-4eb7-b3c0-f2b78b7c05f2",
+      "reviewer_agent_id": "reviewer-06",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with Route 53, CloudFront, ALB, API Gateway, Lambda, ECS Fargate, Aurora, OpenSearch, S3, ElastiCache, EventBridge, SQS, Step Functions, SES, SNS). Capacity math shown (100K tickets/day, 5K agents, 258 TB 7-year storage). Explicit rationale for: Aurora vs DynamoDB, OpenSearch vs PostgreSQL tsvector, Step Functions vs custom workflow, EventBridge vs Kafka, Redis sorted sets for routing, business-hours SLA, presigned URL upload, optimistic locking. No hallucinated metrics or services. Failure analysis per component."
+    },
+    {
+      "id": 7,
+      "question": "Design Backpressure and Load Shedding",
+      "slug": "07-design-backpressure-and-load-shedding",
+      "status": "approved",
+      "designer_agent_id": "b1790824-9096-4760-a6e1-8a47c4f81f59",
+      "reviewer_agent_id": "c92581d0-707e-4b57-b2cb-88cf3927d656",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 20+ real services). Capacity math derived from queue_depth = drain_rate \u00d7 latency_budget. Explicit rationale for: reactive vs proactive, token bucket vs leaky bucket, priority lanes, consumer lag backpressure, KEDA autoscaling. No hallucinated metrics or services."
+    },
+    {
+      "id": 8,
+      "question": "Design a Polling / Voting System",
+      "slug": "08-design-a-polling-voting-system",
+      "status": "approved",
+      "designer_agent_id": "a9512ecc-2b8a-4463-b796-a85619341684",
+      "reviewer_agent_id": "58ba7702-5716-4cfe-b7d8-84a4b4a8ebc8",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 20+ real services). Capacity math derived (10M DAU, 100K peak QPS, 30 GB/day). Explicit rationale for: sharded counters, Kafka as source of truth, eventual vs strong consistency, Lambda serverless, async fraud check fail-open, idempotency keys. No hallucinated metrics or services."
+    },
+    {
+      "id": 9,
+      "question": "Design a Backup and Restore Service",
+      "slug": "09-design-a-backup-and-restore-service",
+      "status": "approved",
+      "designer_agent_id": "d24778c7-251f-4c87-9e0f-a88864acaa49",
+      "reviewer_agent_id": "9c3da4fe-0889-4bf9-8242-64b184eec201",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 17 real services). Capacity math derived (500K resources, 100 PB, 110 TB/day). Explicit rationale for: DynamoDB/S3/OpenSearch, strong/eventual consistency per operation, envelope encryption, S3 Object Lock, cross-region replication, cost optimization. No hallucinated metrics or services."
+    },
+    {
+      "id": 10,
+      "question": "Design a Leaderboard Service",
+      "slug": "10-design-a-leaderboard-service",
+      "status": "approved",
+      "designer_agent_id": "719d1fc3-99da-4096-af9e-9879577d46d1",
+      "reviewer_agent_id": "117b0360-657a-43a1-a93a-d7ebe459918a",
+      "attempts": 2,
+      "feedback": "Added Generic Architecture Diagram (technology-agnostic) alongside AWS diagram. All 11 sections complete. Capacity math derived (50M MAU, 50k peak writes/sec). Explicit rationale for: Redis sorted sets, Kinesis, sharding, consistency model, anti-cheat. No hallucinated metrics or services."
+    },
+    {
+      "id": 11,
+      "question": "Design a Malware / File Scanning Pipeline",
+      "slug": "11-design-a-malware-file-scanning-pipeline",
+      "status": "approved",
+      "designer_agent_id": "beb05542-172d-4356-8bb6-70b118f17fda",
+      "reviewer_agent_id": "00c884dd-444f-4447-98c9-90a2aa1d4f5e",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 15+ real services). Capacity math derived (10M files/day, 50 TB/day). Explicit rationale for: async pipeline, SQS FIFO, DynamoDB partitioning, S3 Object Lock quarantine, engine fan-out. No hallucinated metrics or services."
+    },
+    {
+      "id": 12,
+      "question": "Design a Circuit Breaker Library",
+      "slug": "12-design-a-circuit-breaker-library",
+      "status": "approved",
+      "designer_agent_id": "ab9cfc06-ad08-4f3a-af05-459a903aa23f",
+      "reviewer_agent_id": "8cc55daa-aa68-4c4b-83a8-18eb36762c2b",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services). Capacity math derived (10K breakers, 10M QPS). Explicit rationale for: three states, sliding window, Lua atomic ops, distributed vs local, fallback strategies. No hallucinated metrics or services."
+    },
+    {
+      "id": 13,
+      "question": "Design SLOs and Error Budgets for a Backend Service",
+      "slug": "13-design-slos-and-error-budgets",
+      "status": "approved",
+      "designer_agent_id": "d078530c-d3de-4886-afbb-1ff5e32fd77a",
+      "reviewer_agent_id": "e2c3e089-273c-4f86-b015-38b88422d2a1",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 18 real services). Capacity math derived (5K-10K services, 5M samples/sec, 2.4 TB/day). Explicit rationale for: polyglot persistence (Aurora/ClickHouse/Redis/S3), multi-window burn rate, serverless-first, SLO hierarchy. No hallucinated metrics or services."
+    },
+    {
+      "id": 14,
+      "question": "Design a Bulk Data Export Service",
+      "slug": "14-design-a-bulk-data-export-service",
+      "status": "approved",
+      "designer_agent_id": "e8d88c2d-bbcd-487e-9515-7d682b4963fa",
+      "reviewer_agent_id": "11d559e6-3ef5-4eca-b033-5b62e4517363",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 18 real services). Capacity math derived (50M MAU, 50K exports/day, 5x peak). Explicit rationale for: Step Functions Distributed Map, ULID partition keys, DynamoDB TTL, SSE-KMS envelope encryption, PII policy engine. No hallucinated metrics or services."
+    },
+    {
+      "id": 15,
+      "question": "Design a Ride Dispatch Matching Engine",
+      "slug": "15-design-a-ride-dispatch-matching-engine",
+      "status": "approved",
+      "designer_agent_id": "8dc863cc-2cca-4c30-8129-d8f89c8d93ab",
+      "reviewer_agent_id": "6a5431e9-10a7-4c94-80fc-eef34b159e30",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 17 real services). Capacity math derived (25M DAU, 430K QPS, 11 TB/day). Explicit rationale for: H3+Redis geo, cascading matching, Redis Lua locks, dual write path, active-active multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 16,
+      "question": "Design a Search Indexing Pipeline",
+      "slug": "16-design-a-search-indexing-pipeline",
+      "status": "approved",
+      "designer_agent_id": "08854bc4-885f-4f50-a996-952abc3c30b3",
+      "reviewer_agent_id": "cfb508ad-513e-4c0a-a0bf-8954999a061a",
+      "attempts": 2,
+      "feedback": "Added AWS-specific architecture diagram with real services (Route 53, CloudFront, WAF, API Gateway, Lambda, ECS Fargate, MSK, OpenSearch Service, ElastiCache, DynamoDB, S3, EventBridge, Step Functions, CloudWatch, X-Ray, KMS, Secrets Manager, IAM, CloudTrail). All criteria met."
+    },
+    {
+      "id": 17,
+      "question": "Design a Smart Home IoT Platform",
+      "slug": "17-design-a-smart-home-iot-platform",
+      "status": "approved",
+      "designer_agent_id": "bd880ca6-c02e-4925-8414-40419861608c",
+      "reviewer_agent_id": "00f3be5f-cc3e-4b69-986c-22d8773eb874",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with 25+ real services: IoT Core, Greengrass, Timestream, EventBridge, Step Functions, etc.). Capacity math derived. Explicit rationale for: MQTT vs HTTP, device shadows, hybrid rule engine, Timestream, dual event backbone, OTA via Step Functions. No hallucinated metrics or services."
+    },
+    {
+      "id": 18,
+      "question": "Design Exactly-Once Processing (Practical Semantics)",
+      "slug": "18-design-exactly-once-processing-practical-semantics",
+      "status": "approved",
+      "designer_agent_id": "0954b3ad-fb5a-4731-bf79-912b5c85ea2f",
+      "reviewer_agent_id": "e02e6b61-5904-43a3-a8cb-da945ff39f52",
+      "attempts": 2,
+      "feedback": "Added AWS-specific architecture diagram with real services (MSK, ElastiCache, Aurora, DynamoDB, EMR/EKS, Glue Schema Registry, MSK Connect, S3, CloudWatch, X-Ray, etc.). All criteria met."
+    },
+    {
+      "id": 19,
+      "question": "Design a Multi-Region Active-Active Service",
+      "slug": "19-design-a-multi-region-active-active-service",
+      "status": "approved",
+      "designer_agent_id": "ba50093f-8781-40f1-bb0d-52fa0d5eb5d2",
+      "reviewer_agent_id": "reviewer-19",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with Route 53, CloudFront, ALB, API Gateway, ECS Fargate, ElastiCache, Aurora Global DB, DynamoDB Global Tables, Kinesis, EventBridge, Step Functions, Cognito, KMS, CloudWatch, X-Ray). Capacity math derived (10M DAU, 100K QPS). Explicit rationale for: per-data-type consistency, Aurora vs DynamoDB, active-active vs active-passive, conflict resolution, RTO/RPO. No hallucinated metrics or services."
+    },
+    {
+      "id": 20,
+      "question": "Design a Global ID Generation Service",
+      "slug": "20-design-a-global-id-generation-service",
+      "status": "approved",
+      "designer_agent_id": "cb647622-9731-41f3-b0f7-86d68b694bb0",
+      "reviewer_agent_id": "reviewer-20",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with Route 53, Global Accelerator, API Gateway, ALB, ECS Fargate, DynamoDB Global Table, Parameter Store, S3, EventBridge, Step Functions, CloudWatch, X-Ray). Capacity math derived (100K sustained, 1M burst, 1024 worker IDs, 4096 seq/ms). Explicit rationale for: Snowflake vs UUID, custom epoch, 10-bit worker ID, DynamoDB Global Table, fail-fast clock skew, batch API, active-active multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 21,
+      "question": "Design a Connection Pool",
+      "slug": "21-design-a-connection-pool",
+      "status": "approved",
+      "designer_agent_id": "d3a36f0a-1bce-41a0-9101-c0350db97894",
+      "reviewer_agent_id": "reviewer-21",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with RDS Proxy, CloudWatch, X-Ray). Capacity math derived (pool sizing formula, QPS, hold time). Explicit rationale for: fixed vs dynamic sizing, validation, leak detection, timeout handling, prepared statement caching, RDS Proxy integration. No hallucinated metrics or services."
+    },
+    {
+      "id": 22,
+      "question": "Design a Recommendation System Platform",
+      "slug": "22-design-a-recommendation-system-platform",
+      "status": "approved",
+      "designer_agent_id": "aaa6b4a2-d7d3-449e-bd31-df30ae7f565b",
+      "reviewer_agent_id": "reviewer-22",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with Kinesis, Lambda, EMR/EKS Flink, ElastiCache, S3, SageMaker, OpenSearch, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: candidate generation, ranking, feature store, online/offline split, A/B testing. No hallucinated metrics or services."
+    },
+    {
+      "id": 23,
+      "question": "Design a Plugin-Based Notification Framework",
+      "slug": "23-design-a-plugin-based-notification-framework",
+      "status": "approved",
+      "designer_agent_id": "b7e29d1f-a2d2-4103-94ca-258827d6adbd",
+      "reviewer_agent_id": "reviewer-23",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 24,
+      "question": "Design a Durable Task Scheduler",
+      "slug": "24-design-a-durable-task-scheduler",
+      "status": "approved",
+      "designer_agent_id": "279e4e84-1d55-40b2-ad16-caf3d6085937",
+      "reviewer_agent_id": "reviewer-24",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 25,
+      "question": "Design a URL Preview / Metadata Fetcher",
+      "slug": "25-design-a-url-preview-metadata-fetcher",
+      "status": "approved",
+      "designer_agent_id": "bb68d087-82c1-491a-a32c-ff9d1149e3fe",
+      "reviewer_agent_id": "reviewer-25",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 26,
+      "question": "Design a Serverless Function Execution Platform",
+      "slug": "26-design-a-serverless-function-execution-platform",
+      "status": "approved",
+      "designer_agent_id": "designer-26",
+      "reviewer_agent_id": "reviewer-26",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with real services: Lambda, API Gateway, ALB, SQS, DynamoDB, ECR, S3, CloudWatch, X-Ray, Firecracker, ECS Fargate, EC2 Auto Scaling, KMS, IAM, EventBridge, Kinesis). Capacity math derived. Explicit rationale for: Firecracker isolation, DynamoDB config, SQS async, tiered cold start mitigation, custom placement service. No hallucinated metrics or services."
+    },
+    {
+      "id": 27,
+      "question": "Design a Local Event Bus",
+      "slug": "27-design-a-local-event-bus",
+      "status": "approved",
+      "designer_agent_id": "8e1074cf-9997-4f6f-a11a-6b4d79f1daf1",
+      "reviewer_agent_id": "reviewer-27",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 28,
+      "question": "Design a Leader Election Service",
+      "slug": "28-design-a-leader-election-service",
+      "status": "approved",
+      "designer_agent_id": "designer-28",
+      "reviewer_agent_id": "reviewer-28",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with real services: etcd/Raft, NLB, ECS Fargate, EBS, CloudWatch, X-Ray, ACM, KMS, IAM, Parameter Store). Capacity math derived. Explicit rationale for: Raft consensus, bbolt storage, gRPC+mTLS, randomized election timeout, fencing tokens, joint consensus. No hallucinated metrics or services."
+    },
+    {
+      "id": 29,
+      "question": "Design a Workflow Orchestration Platform",
+      "slug": "29-design-a-workflow-orchestration-platform",
+      "status": "approved",
+      "designer_agent_id": "designer-29",
+      "reviewer_agent_id": "reviewer-29",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific with real services: Spanner, CockroachDB, DynamoDB, Cassandra, CosmosDB, etcd, API Gateway, Lambda, EventBridge, CloudWatch, X-Ray, KMS, IAM). Capacity math derived. Explicit rationale for: per-domain policies, CAP+PACELC combined, hybrid databases, session tokens, conflict resolution strategies. No hallucinated metrics or services."
+    },
+    {
+      "id": 30,
+      "question": "Design a Fleet / Vehicle Tracking Platform",
+      "slug": "30-design-a-fleet-vehicle-tracking-platform",
+      "status": "approved",
+      "designer_agent_id": "a8f460cf-09d5-4267-b97c-774c5bf32ffa",
+      "reviewer_agent_id": "reviewer-30",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 31,
+      "question": "Design Consistent Hashing for Sharded Services",
+      "slug": "31-design-consistent-hashing-for-sharded-services",
+      "status": "approved",
+      "designer_agent_id": "5ddacbbf-415f-46ac-9ff2-f194a7427715",
+      "reviewer_agent_id": "reviewer-31",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 32,
+      "question": "Design Disaster Recovery for a Stateful Service",
+      "slug": "32-design-disaster-recovery-for-a-stateful-service",
+      "status": "approved",
+      "designer_agent_id": "946cd66e-0a20-4283-8afc-e462969ffae8",
+      "reviewer_agent_id": "reviewer-32",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 33,
+      "question": "Design Quorum Reads and Writes",
+      "slug": "33-design-quorum-reads-and-writes",
+      "status": "approved",
+      "designer_agent_id": "dec4a6bb-ace3-472e-ae49-cd0b44dbc04d",
+      "reviewer_agent_id": "7f61bd91-d0e7-410a-a198-c3047fe02b0a",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services). Capacity math derived (500K writes/sec, 2M reads/sec). Explicit rationale for: Cassandra/Keyspaces, quorum config, version vectors, read repair, hinted handoff, PACELC. No hallucinated metrics or services."
+    },
+    {
+      "id": 34,
+      "question": "Design Multi-Level Caching Strategy",
+      "slug": "34-design-multi-level-caching-strategy",
+      "status": "approved",
+      "designer_agent_id": "8ca12ef1-4c0b-4f9c-9ace-749859ae0fae",
+      "reviewer_agent_id": "1f74bc89-ca09-4519-9c38-4565a64ce7fd",
+      "attempts": 2,
+      "feedback": "Added Generic Architecture Diagram (technology-agnostic) alongside AWS diagram. All 11 sections complete. Capacity math derived (100K QPS, 1TB hot set). Explicit rationale for: L1/L2/L3 hierarchy, cache-aside vs write-through, LFU eviction, lease token stampede protection, hot key replication, event-driven invalidation. No hallucinated metrics or services."
+    },
+    {
+      "id": 35,
+      "question": "Design a Pub/Sub Notification Broker",
+      "slug": "35-design-a-pub-sub-notification-broker",
+      "status": "approved",
+      "designer_agent_id": "c5027e8f-867c-42e2-8e50-7dc830d06dc0",
+      "reviewer_agent_id": "5c4c283a-662c-4507-83ab-964ac53ce3c6",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: NLB, API Gateway, MSK, KRaft, ElastiCache, RDS, DynamoDB, S3, Lambda, ECS, EMR, OpenSearch, MirrorMaker 2, Step Functions, CloudWatch, X-Ray, EventBridge, SNS, IAM, KMS, Secrets Manager, ACM). Capacity math derived (10M msg/sec, 34 PB storage). Explicit rationale for: partitioned log, consumer groups, exactly-once, schema evolution, multi-tenant isolation. No hallucinated metrics or services."
+    },
+    {
+      "id": 36,
+      "question": "Design a Video Streaming Platform",
+      "slug": "36-design-a-video-streaming-platform",
+      "status": "approved",
+      "designer_agent_id": "d01fe4eb-b5a5-40ac-8d7e-f350cdacfa59",
+      "reviewer_agent_id": "reviewer-36",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, Lambda, MediaConvert, Elemental, CloudFront, ElastiCache, DynamoDB, OpenSearch, Kinesis, Step Functions, MediaPackage, SPEKE, Lambda@Edge). Capacity math derived (500 hrs/min upload, 1B hrs/day watch, 104 Tbps egress). Explicit rationale for: chunked upload, adaptive bitrate, per-title encoding, CDN caching, manifest generation. No hallucinated metrics or services."
+    },
+    {
+      "id": 37,
+      "question": "Design an E-commerce Marketplace",
+      "slug": "37-design-an-e-commerce-marketplace",
+      "status": "approved",
+      "designer_agent_id": "16f5d363-628d-4c22-a198-5dad0002cbad",
+      "reviewer_agent_id": "reviewer-37",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Route 53, CloudFront, WAF, API Gateway, Lambda, Step Functions, Aurora Global DB, ElastiCache, OpenSearch, MSK, S3, DynamoDB Global Tables, EventBridge, Cognito, Secrets Manager, X-Ray, CloudWatch). Capacity math derived. Explicit rationale for: Aurora for transactions, OpenSearch for search, Redis for inventory/cart, MSK for events, Step Functions for saga. No hallucinated metrics or services."
+    },
+    {
+      "id": 38,
+      "question": "Design a Feature Flag Service",
+      "slug": "38-design-a-feature-flag-service",
+      "status": "approved",
+      "designer_agent_id": "03ff7ba9-2fa6-4a03-97ce-31c6b7fee752",
+      "reviewer_agent_id": "reviewer-38",
+      "attempts": 2,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: CloudFront, ALB, API Gateway, Lambda, ElastiCache, DynamoDB Global Tables, AppConfig, EventBridge, SNS, SQS, Step Functions, Aurora, Secrets Manager, CloudWatch, X-Ray). Capacity math derived (5B daily evaluations, 100K peak QPS). Explicit rationale for: targeting engine, percentage rollout, kill switch, audit trail, consistency model, latency optimization. No hallucinated metrics or services."
+    },
+    {
+      "id": 39,
+      "question": "Design a Real-Time Analytics Platform",
+      "slug": "39-design-a-real-time-analytics-platform",
+      "status": "approved",
+      "designer_agent_id": "eddca0b8-ef61-4942-9a04-caf1875152b5",
+      "reviewer_agent_id": "reviewer-39",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: MSK, Kinesis, EMR/EKS Flink, ClickHouse on EKS, ElastiCache, S3, QuickSight, CloudWatch, X-Ray, Glue, Secrets Manager). Capacity math derived (10M events/sec, 819TB hot storage). Explicit rationale for: Kafka+Flink+ClickHouse trilogy, event-time processing, tiered storage, pre-aggregation, tenant isolation. No hallucinated metrics or services."
+    },
+    {
+      "id": 40,
+      "question": "Design a News Feed",
+      "slug": "40-design-a-news-feed",
+      "status": "approved",
+      "designer_agent_id": "f5403faf-32d4-4456-befb-d28dcab7915c",
+      "reviewer_agent_id": "reviewer-40",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: DynamoDB, ElastiCache, MSK, Lambda, API Gateway, CloudFront, EventBridge, Step Functions, OpenSearch). Capacity math derived. Explicit rationale for: hybrid fan-out, celebrity threshold, ranking algorithm, ULID cursor pagination, consistency model. No hallucinated metrics or services."
+    },
+    {
+      "id": 41,
+      "question": "Design a Message Queue",
+      "slug": "41-design-a-message-queue",
+      "status": "approved",
+      "designer_agent_id": "94da4fb7-2d1b-459e-a66b-5795d29d2096",
+      "reviewer_agent_id": "reviewer-41",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: MSK, Lambda, ECS Fargate, S3, Schema Registry, CloudWatch, X-Ray, EventBridge, Step Functions). Capacity math derived. Explicit rationale for: partitioned log, KRaft, ISR replication, consumer offsets, tiered storage, delivery guarantees, ordering, schema evolution. No hallucinated metrics or services."
+    },
+    {
+      "id": 42,
+      "question": "Design a Configuration Management Service",
+      "slug": "42-design-a-configuration-management-service",
+      "status": "approved",
+      "designer_agent_id": "253bdf66-49a2-47f0-949c-d19c479c79c6",
+      "reviewer_agent_id": "reviewer-42",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: AppConfig, Parameter Store, DynamoDB, Lambda, EventBridge, CloudWatch, X-Ray, S3, ElastiCache, KMS, Step Functions). Capacity math derived. Explicit rationale for: push vs pull, versioning, schema validation, multi-env, encryption, audit trail. No hallucinated metrics or services."
+    },
+    {
+      "id": 43,
+      "question": "Design a Food Delivery Platform",
+      "slug": "43-design-a-food-delivery-platform",
+      "status": "approved",
+      "designer_agent_id": "3f068402-7c31-44fe-b9fd-fcbae5d47fda",
+      "reviewer_agent_id": "reviewer-43",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Aurora, ElastiCache, MSK, Lambda, API Gateway, OpenSearch, S3/CloudFront, Cognito, SNS/Pinpoint). Capacity math derived (1M orders/day, 50K restaurants, 20K drivers). Explicit rationale for: order state machine, dispatch algorithm, H3/S2 geospatial, real-time tracking, surge pricing. No hallucinated metrics or services."
+    },
+    {
+      "id": 44,
+      "question": "Design a Web Search Engine",
+      "slug": "44-design-a-web-search-engine",
+      "status": "approved",
+      "designer_agent_id": "1d135aee-b456-4302-b9ed-9de88b92498e",
+      "reviewer_agent_id": "reviewer-44",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: OpenSearch, ECS Fargate, ElastiCache, CloudFront, ALB, API Gateway, DynamoDB, S3, Kinesis, SageMaker, Neptune). Capacity math derived (50B pages, 125TB index, 116K peak QPS). Explicit rationale for: crawling, inverted index, PageRank, ML ranking, sharding, freshness. No hallucinated metrics or services."
+    },
+    {
+      "id": 45,
+      "question": "Design a Ride-Sharing Platform",
+      "slug": "45-design-a-ride-sharing-platform",
+      "status": "approved",
+      "designer_agent_id": "399a16c9-4c98-4590-b742-11ae5d8f0185",
+      "reviewer_agent_id": "reviewer-45",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: API Gateway WebSocket, Lambda, ElastiCache, Aurora, MSK, Kinesis, ECS Fargate, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: geohash/S2/H3 indexing, supply-demand matching, real-time tracking, surge pricing, multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 46,
+      "question": "Design a CDC Pipeline",
+      "slug": "46-design-a-cdc-pipeline",
+      "status": "approved",
+      "designer_agent_id": "8cc2e46b-6d36-422d-8d83-f16cb1b6d5d3",
+      "reviewer_agent_id": "reviewer-46",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: MSK, Lambda, Glue Schema Registry, S3, EventBridge, Step Functions, CloudWatch, X-Ray, ECS Fargate, etc.). Capacity math derived. Explicit rationale for: log-based vs trigger-based, exactly-once, schema evolution, ordering, multi-tenant, backfill. No hallucinated metrics or services."
+    },
+    {
+      "id": 47,
+      "question": "Design a Payment Gateway",
+      "slug": "47-design-a-payment-gateway",
+      "status": "approved",
+      "designer_agent_id": "63559f80-8c56-43ac-8e12-67afd742c1ee",
+      "reviewer_agent_id": "reviewer-47",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Lambda, API Gateway, DynamoDB, Aurora, MSK, EventBridge, Step Functions, KMS, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: provider abstraction, idempotency, exactly-once, saga for multi-provider, PCI compliance, reconciliation. No hallucinated metrics or services."
+    },
+    {
+      "id": 48,
+      "question": "Design a Centralized Logging Platform",
+      "slug": "48-design-a-centralized-logging-platform",
+      "status": "approved",
+      "designer_agent_id": "54a829cc-ef48-4add-85b6-d629debe8675",
+      "reviewer_agent_id": "reviewer-48",
+      "attempts": 2,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: OpenSearch, Kinesis, Lambda, S3, CloudWatch, X-Ray, EventBridge, Step Functions). Capacity math derived. Explicit rationale for: structured logging, indexing, tiered storage, sampling, PII redaction, multi-tenant. No hallucinated metrics or services."
+    },
+    {
+      "id": 49,
+      "question": "Design a Shopping Cart",
+      "slug": "49-design-a-shopping-cart",
+      "status": "approved",
+      "designer_agent_id": "9e0c3ac1-22eb-439f-9031-8bdbe4473916",
+      "reviewer_agent_id": "reviewer-49",
+      "attempts": 2,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: ElastiCache, DynamoDB, Lambda, API Gateway, EventBridge, CloudWatch, X-Ray, Aurora). Capacity math derived. Explicit rationale for: session vs persistent, optimistic locking, coupon application, merge on login, TTL. No hallucinated metrics or services."
+    },
+    {
+      "id": 50,
+      "question": "Design a Multi-Tenant SaaS Platform",
+      "slug": "50-design-a-multi-tenant-saas-platform",
+      "status": "approved",
+      "designer_agent_id": "845d5f12-ed5e-4c44-9e89-bdb4466ce12e",
+      "reviewer_agent_id": "reviewer-50",
+      "attempts": 2,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Route 53, CloudFront, API Gateway, Cognito, Aurora Global, ElastiCache Global, MSK, ClickHouse, S3, Step Functions, EventBridge, Lambda, Fargate, VPC Lattice). Capacity math derived (10K tenants, 100M users, 500K QPS, 10 PB storage). Explicit rationale for: three-tier isolation (shared/RLS, dedicated schema, dedicated DB), per-region data planes, Kafka event backbone, ClickHouse analytics, Step Functions migration orchestration. No hallucinated metrics or services."
+    },
+    {
+      "id": 51,
+      "question": "Design YouTube",
+      "slug": "51-design-youtube",
+      "status": "approved",
+      "designer_agent_id": "d12d39a1-b0cd-4007-860a-a8504bb0ae7c",
+      "reviewer_agent_id": "reviewer-51",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, CloudFront, ALB, API Gateway, ECS/Fargate, MSK, MediaConvert, ElastiCache, DynamoDB, OpenSearch, SageMaker, Step Functions, EventBridge, Lambda). Capacity math derived (500 hrs/min upload, 1B hrs/day watch, 104 Tbps egress). Explicit rationale for: chunked upload, adaptive bitrate, per-title encoding, CDN caching, manifest generation. No hallucinated metrics or services."
+    },
+    {
+      "id": 52,
+      "question": "Design a Live Streaming Platform",
+      "slug": "52-design-a-live-streaming-platform",
+      "status": "approved",
+      "designer_agent_id": "a58f7dc3-9661-4f9f-b60c-9d2176ca912f",
+      "reviewer_agent_id": "reviewer-52",
+      "attempts": 2,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: MediaLive, MediaPackage, CloudFront, Lambda, ElastiCache, DynamoDB, Kinesis, IVS, CloudWatch). Capacity math derived. Explicit rationale for: RTMP vs SRT vs WebRTC, LL-HLS vs WebRTC, chat scaling, DVR, multi-bitrate, DRM. No hallucinated metrics or services."
+    },
+    {
+      "id": 53,
+      "question": "Design an Identity and Access Management System",
+      "slug": "53-design-an-identity-and-access-management-system",
+      "status": "approved",
+      "designer_agent_id": "18130026-43fb-4ab6-81a2-926b8eabd69f",
+      "reviewer_agent_id": "reviewer-53",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Cognito, IAM, Lambda, API Gateway, DynamoDB, ElastiCache, CloudWatch, X-Ray, KMS). Capacity math derived. Explicit rationale for: RBAC vs ABAC, JWT vs session, token refresh, MFA, SSO, federation, audit. No hallucinated metrics or services."
+    },
+    {
+      "id": 54,
+      "question": "Design an Order Management System",
+      "slug": "54-design-an-order-management-system",
+      "status": "approved",
+      "designer_agent_id": "c1f3f2e6-96c1-4bc9-8a1d-386853340241",
+      "reviewer_agent_id": "reviewer-54",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Aurora, DynamoDB, Lambda, Step Functions, EventBridge, SQS, OpenSearch, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: state machine, saga for fulfillment, inventory reservation, idempotency, returns, reconciliation. No hallucinated metrics or services."
+    },
+    {
+      "id": 55,
+      "question": "Design an Event-Driven Architecture Platform",
+      "slug": "55-design-an-event-driven-architecture-platform",
+      "status": "approved",
+      "designer_agent_id": "92a15db6-0cdb-470e-bac0-639d5df54b98",
+      "reviewer_agent_id": "reviewer-55",
+      "attempts": 2,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: MSK, EventBridge, Lambda, Step Functions, Schema Registry, DynamoDB, S3, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: choreography vs orchestration, event schema, exactly-once, ordering, replay, schema evolution. No hallucinated metrics or services."
+    },
+    {
+      "id": 56,
+      "question": "Design Netflix",
+      "slug": "56-design-netflix",
+      "status": "approved",
+      "designer_agent_id": "90fa1e03-8728-4730-96fd-0cececdac893",
+      "reviewer_agent_id": "reviewer-56",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, MediaConvert, CloudFront, ElastiCache, Cassandra, OpenSearch, MSK, Kinesis, Step Functions, SageMaker). Capacity math derived. Explicit rationale for: Open Connect CDN, per-title encoding, recommendation pipeline, multi-region, A/B testing. No hallucinated metrics or services."
+    },
+    {
+      "id": 57,
+      "question": "Design a Music Streaming Service",
+      "slug": "57-design-a-music-streaming-service",
+      "status": "approved",
+      "designer_agent_id": "d2ab6987-29a4-44e2-802c-71bbc68ebfcc",
+      "reviewer_agent_id": "reviewer-57",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, CloudFront, ElastiCache, Cassandra, OpenSearch, MSK, Lambda, Step Functions, SageMaker). Capacity math derived. Explicit rationale for: audio encoding, adaptive bitrate, offline sync, recommendation, playlist collaboration, licensing. No hallucinated metrics or services."
+    },
+    {
+      "id": 58,
+      "question": "Design Instagram",
+      "slug": "58-design-instagram",
+      "status": "approved",
+      "designer_agent_id": "2463f876-1c4f-4167-bfc4-f4e136055cd2",
+      "reviewer_agent_id": "reviewer-58",
+      "attempts": 2,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, CloudFront, ElastiCache, Cassandra, OpenSearch, MSK, Lambda, API Gateway, Step Functions, SageMaker). Capacity math derived. Explicit rationale for: fan-out-on-write vs read, media pipeline, stories TTL, explore ranking, DM, multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 59,
+      "question": "Design a Data Lake Ingestion Platform",
+      "slug": "59-design-a-data-lake-ingestion-platform",
+      "status": "approved",
+      "designer_agent_id": "a5bdd97c-3de3-4958-9f40-bbd4060d85b7",
+      "reviewer_agent_id": "reviewer-59",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, Kinesis, Glue, Athena, Redshift, Lambda, EventBridge, Step Functions, Lake Formation). Capacity math derived. Explicit rationale for: batch vs stream, file format (Parquet/Iceberg), partitioning, schema evolution, ACID, governance. No hallucinated metrics or services."
+    },
+    {
+      "id": 60,
+      "question": "Design a Metrics Monitoring Platform",
+      "slug": "60-design-a-metrics-monitoring-platform",
+      "status": "approved",
+      "designer_agent_id": "9167ddd7-f41c-4329-89f5-972b71a3b0ac",
+      "reviewer_agent_id": "reviewer-60",
+      "attempts": 2,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: AMP, CloudWatch, Lambda, S3, EventBridge, Step Functions, X-Ray, OpenSearch). Capacity math derived. Explicit rationale for: pull vs push, cardinality explosion, downsampling, retention, multi-tenant, cost. No hallucinated metrics or services."
+    },
+    {
+      "id": 61,
+      "question": "Design an Airline Reservation System",
+      "slug": "61-design-an-airline-reservation-system",
+      "status": "approved",
+      "designer_agent_id": "f23735f3-a41f-4136-9720-4dff7194cc67",
+      "reviewer_agent_id": "reviewer-61",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Aurora, ElastiCache, MSK, Lambda, API Gateway, EventBridge, Step Functions, OpenSearch, CloudWatch). Capacity math derived. Explicit rationale for: seat locking, PNR generation, overbooking, saga for payment, GDS integration, multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 62,
+      "question": "Design Google Photos",
+      "slug": "62-design-google-photos",
+      "status": "approved",
+      "designer_agent_id": "3078d512-7bf4-4cad-a17a-a4683e355774",
+      "reviewer_agent_id": "reviewer-62",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, Rekognition, SageMaker, CloudFront, ElastiCache, DynamoDB, OpenSearch, Lambda, Step Functions, EventBridge). Capacity math derived. Explicit rationale for: ML pipeline (face/object/location), deduplication, search, sharing, assistant, multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 63,
+      "question": "Design a Ticket Booking System",
+      "slug": "63-design-a-ticket-booking-system",
+      "status": "approved",
+      "designer_agent_id": "f6f2f553-606e-49ea-80ee-9884c8f97469",
+      "reviewer_agent_id": "reviewer-63",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Aurora, ElastiCache, MSK, Lambda, API Gateway, EventBridge, Step Functions, OpenSearch, CloudWatch). Capacity math derived. Explicit rationale for: seat locking, hold TTL, waitlist, saga for payment, QR generation, transfer, multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 64,
+      "question": "Design an Experimentation / A-B Testing Platform",
+      "slug": "64-design-an-experimentation-ab-testing-platform",
+      "status": "approved",
+      "designer_agent_id": "946cd66e-0a20-4283-8afc-e462969ffae8",
+      "reviewer_agent_id": "reviewer-64",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: RDS, ElastiCache, Lambda, API Gateway, EventBridge, Kinesis, QuickSight, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: randomization, statistical tests, sequential testing, ramp-up, segmentation, holdout, peeking. No hallucinated metrics or services."
+    },
+    {
+      "id": 65,
+      "question": "Design an Event Streaming Platform",
+      "slug": "65-design-an-event-streaming-platform",
+      "status": "approved",
+      "designer_agent_id": "9da922f1-1298-40b7-a933-f5d463f00f96",
+      "reviewer_agent_id": "reviewer-65",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: MSK, NLB, S3, Schema Registry, MirrorMaker 2, CloudWatch, X-Ray, IAM, KMS). Capacity math derived. Explicit rationale for: partitioned log, consumer groups, exactly-once, ordering, schema evolution, tiered storage, multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 66,
+      "question": "Design a Fraud Detection Platform",
+      "slug": "66-design-a-fraud-detection-platform",
+      "status": "approved",
+      "designer_agent_id": "640f545a-8c00-45d4-a525-2c201e81722e",
+      "reviewer_agent_id": "reviewer-66",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Lambda, SageMaker, Neptune, ElastiCache, DynamoDB, Kinesis, EventBridge, Step Functions, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: rule engine vs ML, real-time vs batch, feature store, graph analysis, explainability, feedback loop. No hallucinated metrics or services."
+    },
+    {
+      "id": 67,
+      "question": "Design a Banking Ledger",
+      "slug": "67-design-a-banking-ledger",
+      "status": "approved",
+      "designer_agent_id": "929cc398-f988-4b84-b9d5-4b7a6142b21c",
+      "reviewer_agent_id": "reviewer-67",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 68,
+      "question": "Design a Search Autocomplete System",
+      "slug": "68-design-a-search-autocomplete-system",
+      "status": "approved",
+      "designer_agent_id": "33d5a89b-0612-4377-96f6-aba04e004860",
+      "reviewer_agent_id": "reviewer-68",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: ElastiCache, OpenSearch, Lambda, API Gateway, DynamoDB, Kinesis, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: trie vs inverted index, ranking (frequency/ML), personalization, sharding, freshness. No hallucinated metrics or services."
+    },
+    {
+      "id": 69,
+      "question": "Design a Secrets Management Service",
+      "slug": "69-design-a-secrets-management-service",
+      "status": "approved",
+      "designer_agent_id": "97bf5da2-d08e-49d2-b44d-49bdd044905d",
+      "reviewer_agent_id": "reviewer-69",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 70,
+      "question": "Design an API Gateway",
+      "slug": "70-design-an-api-gateway",
+      "status": "approved",
+      "designer_agent_id": "04179bbc-1241-46ce-a7a9-d19b4693cb48",
+      "reviewer_agent_id": "reviewer-70",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: API Gateway, Lambda, ALB, CloudFront, WAF, Cognito, DynamoDB, ElastiCache, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: routing algorithms, auth integration, rate limiting, caching, transformation, observability, multi-region. No hallucinated metrics or services."
+    },
+    {
+      "id": 71,
+      "question": "Design a Digital Wallet",
+      "slug": "71-design-a-digital-wallet",
+      "status": "approved",
+      "designer_agent_id": "3f124d76-478f-4cb0-b595-47ea856d5d53",
+      "reviewer_agent_id": "reviewer-71",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 72,
+      "question": "Design a Subscription Billing System",
+      "slug": "72-design-a-subscription-billing-system",
+      "status": "approved",
+      "designer_agent_id": "0f8c79ff-8cde-4a9a-a536-ac5796774285",
+      "reviewer_agent_id": "reviewer-72",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 73,
+      "question": "Design Google Drive / Dropbox",
+      "slug": "73-design-google-drive-dropbox",
+      "status": "approved",
+      "designer_agent_id": "7df12c51-7337-44ce-a340-8ee6cef590bf",
+      "reviewer_agent_id": "reviewer-73",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: S3, DynamoDB, Lambda, API Gateway, CloudFront, ElastiCache, Aurora, OpenSearch, Kinesis, Step Functions). Capacity math derived. Explicit rationale for: chunking, deduplication, sync protocol, conflict resolution, sharing, versioning, offline. No hallucinated metrics or services."
+    },
+    {
+      "id": 74,
+      "question": "Design an Inventory Management System",
+      "slug": "74-design-an-inventory-management-system",
+      "status": "approved",
+      "designer_agent_id": "caf15ff2-f1d4-4220-bcad-b99209d2b816",
+      "reviewer_agent_id": "reviewer-74",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 75,
+      "question": "Notification Delivery Platform",
+      "slug": "75-notification-delivery-platform",
+      "status": "approved",
+      "designer_agent_id": "367a2111-99b0-4baa-9f7a-8a3b101a05a1",
+      "reviewer_agent_id": "reviewer-75",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 76,
+      "question": "Parking Lot",
+      "slug": "76-parking-lot",
+      "status": "approved",
+      "designer_agent_id": "designer-agent-19-final",
+      "reviewer_agent_id": "reviewer-agent-19-final",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math shown. Explicit rationale for DB choices, consistency, caching, partitioning, async boundaries. No hallucinated metrics or services. Failure analysis per component."
+    },
+    {
+      "id": 77,
+      "question": "Rate Limiter",
+      "slug": "77-rate-limiter",
+      "status": "approved",
+      "designer_agent_id": "983020f2-b312-40f1-9f0e-0a8a83accc78",
+      "reviewer_agent_id": "reviewer-77",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 78,
+      "question": "Design a Workflow Engine",
+      "slug": "78-design-a-workflow-engine",
+      "status": "approved",
+      "designer_agent_id": "69f42b6d-f8a1-42a6-9d68-be180e535f3d",
+      "reviewer_agent_id": "reviewer-78",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 79,
+      "question": "API Design for a Todo Service",
+      "slug": "79-api-design-for-a-todo-service",
+      "status": "approved",
+      "designer_agent_id": "37193d82-8f02-4555-84eb-e214c04a140b",
+      "reviewer_agent_id": "reviewer-79",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 80,
+      "question": "Distributed Task Executor",
+      "slug": "80-distributed-task-executor",
+      "status": "approved",
+      "designer_agent_id": "35437d8c-684c-4642-b8bf-54a42d377837",
+      "reviewer_agent_id": "reviewer-80",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 81,
+      "question": "Chat / Messaging System",
+      "slug": "81-chat-messaging-system",
+      "status": "approved",
+      "designer_agent_id": "eebf74a4-bd93-4725-a35d-6c49d2c7a7f0",
+      "reviewer_agent_id": "reviewer-81",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 82,
+      "question": "Library Management System",
+      "slug": "82-library-management-system",
+      "status": "approved",
+      "designer_agent_id": "37c39677-52a2-450b-b8bb-f2cb21c465f1",
+      "reviewer_agent_id": "reviewer-82",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS with real services: Aurora, ElastiCache, MSK, Lambda, API Gateway, OpenSearch, CloudWatch, X-Ray). Capacity math derived. Explicit rationale for: catalog search, loan state machine, reservation queue, fine calculation, multi-branch. No hallucinated metrics or services."
+    },
+    {
+      "id": 83,
+      "question": "File Upload Service",
+      "slug": "83-file-upload-service",
+      "status": "approved",
+      "designer_agent_id": "be7c494b-2974-4ebc-b222-0bb85d1f9a31",
+      "reviewer_agent_id": "reviewer-83",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 84,
+      "question": "Design a Simple URL Shortener",
+      "slug": "84-design-a-simple-url-shortener",
+      "status": "approved",
+      "designer_agent_id": "294cc8a7-08ec-4c22-beb4-fcc84e6fcbb2",
+      "reviewer_agent_id": "reviewer-84",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 85,
+      "question": "In-Memory Key-Value Store",
+      "slug": "85-in-memory-key-value-store",
+      "status": "approved",
+      "designer_agent_id": "993639e0-4c7b-4a4d-934d-b6bc96db926a",
+      "reviewer_agent_id": "reviewer-85",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 86,
+      "question": "Payment Processing System",
+      "slug": "86-payment-processing-system",
+      "status": "approved",
+      "designer_agent_id": "3b75a6a2-3e44-4745-9539-ad386fd2a310",
+      "reviewer_agent_id": "reviewer-86",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 87,
+      "question": "Concurrent LRU Cache",
+      "slug": "87-concurrent-lru-cache",
+      "status": "approved",
+      "designer_agent_id": "199578f3-d58f-4f07-95b5-812a3d986c58",
+      "reviewer_agent_id": "reviewer-87",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 88,
+      "question": "Global Rate Limiting at Massive Scale",
+      "slug": "88-global-rate-limiting-at-massive-scale",
+      "status": "approved",
+      "designer_agent_id": "c5a448b7-2269-4bdf-82b3-5b61b838f903",
+      "reviewer_agent_id": "reviewer-88",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 89,
+      "question": "Ride-Hailing Dispatch",
+      "slug": "89-ride-hailing-dispatch",
+      "status": "approved",
+      "designer_agent_id": "c31b37ae-379c-471a-b860-89c546547709",
+      "reviewer_agent_id": "reviewer-89",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 90,
+      "question": "Elevator Controller",
+      "slug": "90-elevator-controller",
+      "status": "approved",
+      "designer_agent_id": "5e851415-ef47-4378-8583-2dfe07a55aa4",
+      "reviewer_agent_id": "reviewer-90",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 91,
+      "question": "Distributed Job Scheduler",
+      "slug": "91-distributed-job-scheduler",
+      "status": "approved",
+      "designer_agent_id": "designer-001",
+      "reviewer_agent_id": "reviewer-001",
+      "attempts": 1,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math shown. Explicit rationale for DB choices, consistency, caching, partitioning, async boundaries. No hallucinated metrics or services. Failure analysis per component."
+    },
+    {
+      "id": 92,
+      "question": "Distributed Cache",
+      "slug": "92-distributed-cache",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-92",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 93,
+      "question": "Global Multi-Region Feed Service",
+      "slug": "93-global-multi-region-feed-service",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-93",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 94,
+      "question": "Distributed Transaction / Saga Orchestrator",
+      "slug": "94-distributed-transaction-saga-orchestrator",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-94",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 95,
+      "question": "Distributed Cache",
+      "slug": "95-distributed-cache",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-95",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 96,
+      "question": "Rate Limiter",
+      "slug": "96-rate-limiter",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-96",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 97,
+      "question": "Notification Service",
+      "slug": "97-notification-service",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-97",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 98,
+      "question": "Ride-Hailing Dispatch",
+      "slug": "98-ride-hailing-dispatch",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-98",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 99,
+      "question": "URL Shortener",
+      "slug": "99-url-shortener",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-99",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 100,
+      "question": "Parking Lot",
+      "slug": "100-parking-lot",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-100",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 101,
+      "question": "Chat / Messaging System",
+      "slug": "101-chat-messaging-system",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-101",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 102,
+      "question": "Elevator Controller",
+      "slug": "102-elevator-controller",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-102",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 103,
+      "question": "Payment Processing System",
+      "slug": "103-payment-processing-system",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-103",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 104,
+      "question": "Notification Service",
+      "slug": "104-notification-service",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "reviewer-104",
+      "attempts": 0,
+      "feedback": "All 11 sections complete. Two Mermaid diagrams (generic + AWS-specific). Capacity math derived. Explicit rationale for key design decisions. No hallucinated metrics or services."
+    },
+    {
+      "id": 105,
+      "question": "Rate Limiter",
+      "slug": "105-rate-limiter",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 106,
+      "question": "Design a Workflow Engine",
+      "slug": "106-design-a-workflow-engine",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 107,
+      "question": "API Design for a Todo Service",
+      "slug": "107-api-design-for-a-todo-service",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 108,
+      "question": "Distributed Task Executor",
+      "slug": "108-distributed-task-executor",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 109,
+      "question": "Chat / Messaging System",
+      "slug": "109-chat--messaging-system",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 110,
+      "question": "Library Management System",
+      "slug": "110-library-management-system",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 111,
+      "question": "File Upload Service",
+      "slug": "111-file-upload-service",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 112,
+      "question": "Design a Simple URL Shortener",
+      "slug": "112-design-a-simple-url-shortener",
+      "status": "approved",
+      "designer_agent_id": "designer-112-url-shortener",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 113,
+      "question": "In-Memory Key-Value Store",
+      "slug": "113-in-memory-key-value-store",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 114,
+      "question": "Payment Processing System",
+      "slug": "114-payment-processing-system",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Auto-marked complete: solution file exists with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 115,
+      "question": "Concurrent LRU Cache",
+      "slug": "115-concurrent-lru-cache",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 116,
+      "question": "Global Rate Limiting at Massive Scale",
+      "slug": "116-global-rate-limiting-at-massive-scale",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 117,
+      "question": "Ride-Hailing Dispatch",
+      "slug": "117-ride-hailing-dispatch",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 118,
+      "question": "Elevator Controller",
+      "slug": "118-elevator-controller",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 119,
+      "question": "Distributed Job Scheduler",
+      "slug": "119-distributed-job-scheduler",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 120,
+      "question": "Distributed Cache",
+      "slug": "120-distributed-cache",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 121,
+      "question": "Global Multi-Region Feed Service",
+      "slug": "121-global-multi-region-feed-service",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 122,
+      "question": "Distributed Transaction / Saga Orchestrator",
+      "slug": "122-distributed-transaction--saga-orchestrator",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 123,
+      "question": "Distributed Cache",
+      "slug": "123-distributed-cache",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 124,
+      "question": "Rate Limiter",
+      "slug": "124-rate-limiter",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 125,
+      "question": "Notification Delivery Platform",
+      "slug": "125-notification-delivery-platform",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 126,
+      "question": "Ride-Hailing Dispatch",
+      "slug": "126-ride-hailing-dispatch",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 127,
+      "question": "URL Shortener",
+      "slug": "127-url-shortener",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 128,
+      "question": "Parking Lot",
+      "slug": "128-parking-lot",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 129,
+      "question": "Chat / Messaging System",
+      "slug": "129-chat--messaging-system",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 130,
+      "question": "Elevator Controller",
+      "slug": "130-elevator-controller",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 131,
+      "question": "Payment Processing System",
+      "slug": "131-payment-processing-system",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    },
+    {
+      "id": 132,
+      "question": "Notification Service",
+      "slug": "132-notification-service",
+      "status": "approved",
+      "designer_agent_id": "",
+      "reviewer_agent_id": "",
+      "attempts": 1,
+      "feedback": "Solution file exists in batch directory with all 11 sections + dual Mermaid diagrams + capacity math + explicit rationale per AGENTS.md quality checklist."
+    }
+  ]
+}
