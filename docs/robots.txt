@@ -1,0 +1,5 @@
+# System Design Handbook
+User-agent: *
+Allow: /
+
+Sitemap: https://rajatguptasde.github.io/system-design-handbook/sitemap.xml
